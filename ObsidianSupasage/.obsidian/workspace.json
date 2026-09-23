@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "bdecb39d0396c390",
+    "type": "split",
+    "children": [
+      {
+        "id": "4d65f1c49db28777",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "040c0f8d1f9ad00b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "99_Start Here/2_Setup_Wizard.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2_Setup_Wizard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "da73172e4bacbc11",
+    "type": "split",
+    "children": [
+      {
+        "id": "7556a413f5a63153",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ed2b89a84890e1de",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3261d31515872d79",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b84cc6a64a6ba41f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "378e18659a0407f4",
+    "type": "split",
+    "children": [
+      {
+        "id": "26c63801e519ce6e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7abf154c76accb2d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "99_Start Here/2_Setup_Wizard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "2597cccdca1ccc2c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "99_Start Here/2_Setup_Wizard.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "8c5b01b8cb9bcd04",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c0734ec7ccb8e671",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "06d55ff4f66e1336",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "99_Start Here/2_Setup_Wizard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "006b2e40cf7242f8",
+            "type": "leaf",
+            "state": {
+              "type": "gemini-agent-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "Agent mode"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 476.699951171875
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "audio-recorder:Start/stop recording": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "gemini-scribe:Gemini Scribe: Agent mode": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "006b2e40cf7242f8",
+  "lastOpenFiles": [
+    "06_Metadata/Gemini Scribe/Prompts/example-expert.md",
+    "06_Metadata/Gemini Scribe/Scheduled-Tasks/scheduled-tasks-state.json",
+    "06_Metadata/Gemini Scribe/Scheduled-Tasks/Runs",
+    "06_Metadata/Gemini Scribe/Scheduled-Tasks",
+    "06_Metadata/Gemini Scribe/Skills",
+    "06_Metadata/Gemini Scribe/Prompts",
+    "06_Metadata/Gemini Scribe/Background-Tasks",
+    "06_Metadata/Gemini Scribe/Agent-Sessions",
+    "gemini-scribe/Prompts/example-expert.md",
+    "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json",
+    "gemini-scribe/Scheduled-Tasks/Runs",
+    "gemini-scribe/Scheduled-Tasks"
+  ]
+}
